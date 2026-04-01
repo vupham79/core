@@ -1,0 +1,13 @@
+{
+  "domain": "signsbeat",
+  "name": "Signsbeat",
+  "codeowners": ["@your-github-handle"],
+  "config_flow": true,
+  "dependencies": ["http"],
+  "documentation": "https://www.home-assistant.io/integrations/signsbeat",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "loggers": ["signsbeat"],
+  "quality_scale": "bronze",
+  "requirements": []
+}

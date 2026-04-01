@@ -1,0 +1,76 @@
+rules:
+  # --- Bronze (mandatory) ---
+  action-setup:
+    status: exempt
+    comment: Integration does not register any custom service actions.
+  appropriate-polling:
+    status: done
+    comment: Uses DataUpdateCoordinator with a 60-minute interval (cloud_polling minimum).
+  brands: done
+  common-modules: done
+  config-flow: done
+  config-flow-test-coverage: done
+  dependency-transparency: done
+  docs-actions:
+    status: exempt
+    comment: No custom service actions.
+  docs-high-level-description: done
+  docs-installation-instructions: done
+  docs-removal-instructions: done
+  entity-event-setup:
+    status: exempt
+    comment: Entities use CoordinatorEntity; no manual event subscription required.
+  entity-unique-id: done
+  has-entity-name: done
+  runtime-data: done
+  test-before-configure: done
+  test-before-setup: done
+  unique-config-entry: done
+
+  # --- Silver ---
+  action-exceptions:
+    status: exempt
+    comment: No custom service actions.
+  config-entry-unloading: done
+  docs-configuration-parameters: todo
+  docs-installation-parameters: todo
+  entity-unavailable: done
+  integration-owner: todo
+  log-when-unavailable: done
+  parallel-updates: done
+  reauthentication-flow: done
+  test-coverage: todo
+
+  # --- Gold ---
+  devices: done
+  diagnostics: todo
+  discovery:
+    status: exempt
+    comment: Cloud service; device discovery is not applicable.
+  discovery-update-info:
+    status: exempt
+    comment: Cloud service; no network discovery.
+  docs-data-update: todo
+  docs-known-limitations: todo
+  docs-supported-devices: todo
+  docs-supported-functions: todo
+  docs-troubleshooting: todo
+  docs-use-cases: todo
+  dynamic-devices:
+    status: exempt
+    comment: No physical devices; user account is the only logical device.
+  entity-category: done
+  entity-device-class: done
+  entity-disabled-by-default:
+    status: exempt
+    comment: All four score sensors are primary user-facing sensors; none are noisy diagnostics.
+  entity-translations: done
+  exception-translations: todo
+  icon-translations: todo
+  reconfiguration-flow: todo
+  repair-issues:
+    status: exempt
+    comment: No repair flows required.
+  stale-devices:
+    status: exempt
+    comment: Single service device per account; never becomes stale.

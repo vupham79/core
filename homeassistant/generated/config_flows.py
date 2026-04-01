@@ -639,6 +639,7 @@ FLOWS = {
         "shelly",
         "shopping_list",
         "sia",
+        "signsbeat",
         "simplefin",
         "simplepush",
         "simplisafe",
